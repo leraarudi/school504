@@ -35,4 +35,6 @@ def etalon(n,m):
 #     # fn()
     etalon(3,1)
 
+print('Hello world')
+
 
