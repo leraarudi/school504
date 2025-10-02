@@ -3,9 +3,9 @@ from tkinter import messagebox as mb
 from tkinter import simpledialog as sd
 import datetime
 import time
-# import pygame as pg
-# pg.init()
-# pg.mixer.music.load('music.mp3')
+import pygame as pg
+pg.init()
+pg.mixer.music.load('music.mp3')
 
 def set():
     ren = sd.askstring('Время напоминания',
